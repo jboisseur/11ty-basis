@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0 auto;
+  max-width: 90%;
+}
+
+header h1 img {
+  margin-right: 0.25rem;
+} 
+
+footer {
+    text-align: center;
+    font-size: x-small;    
+}
+
+/* From Simple.css */
+header nav ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  margin: 0 0.5rem 1rem 0.5rem;
+  display: inline-block;
+  padding: 0.1rem 1rem;
+  text-decoration: none;
+}
