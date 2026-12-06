@@ -1,5 +1,5 @@
 ---
-tags: headernav
+tags: mainnav
 order: 1
 layout: page.njk
 title: Home

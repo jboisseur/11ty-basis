@@ -5,10 +5,10 @@ export default function (eleventyConfig) {
     // Copy assets
     eleventyConfig.addPassthroughCopy("./src/assets/");
 
-    // Returns headernav items, sorted by order
-	eleventyConfig.addCollection('headernav', (collection) => {
+    // Returns main nav items, sorted by order
+	eleventyConfig.addCollection('mainnav', (collection) => {
         return collection
-            .getFilteredByTags("headernav")
+            .getFilteredByTags("mainnav")
 			.sort((a, b) => (Number(a.data.order) > Number(b.data.order) ? 1 : -1));
 	});
 }
