@@ -4,6 +4,7 @@ export default function (eleventyConfig) {
 
     // Copy assets
     eleventyConfig.addPassthroughCopy("./src/assets/");
+    eleventyConfig.addPassthroughCopy("./src/robots.txt");
 
     // Returns main nav items, sorted by order
 	eleventyConfig.addCollection('mainnav', (collection) => {
